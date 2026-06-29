@@ -1,0 +1,12 @@
+[
+  { "id": "electrician", "name": "Electrician", "icon": "Zap", "description": "Wiring, repairs, and installations", "workerCount": 5 },
+  { "id": "plumber", "name": "Plumber", "icon": "Droplet", "description": "Pipes, leaks, and water systems", "workerCount": 5 },
+  { "id": "mechanic", "name": "Mechanic", "icon": "Wrench", "description": "Car and motorcycle repairs", "workerCount": 5 },
+  { "id": "cleaner", "name": "Cleaner", "icon": "Sparkles", "description": "Homes, offices, and move-outs", "workerCount": 5 },
+  { "id": "painter", "name": "Painter", "icon": "PaintBucket", "description": "Interior and exterior finishes", "workerCount": 5 },
+  { "id": "carpenter", "name": "Carpenter", "icon": "Hammer", "description": "Furniture, frames, and woodwork", "workerCount": 5 },
+  { "id": "mason", "name": "Mason", "icon": "Bricks", "description": "Foundations, plastering, blockwork", "workerCount": 5 },
+  { "id": "welder", "name": "Welder", "icon": "Flame", "description": "Gates, grilles, and steelwork", "workerCount": 5 },
+  { "id": "gardener", "name": "Gardener", "icon": "Trees", "description": "Landscaping and lawn care", "workerCount": 5 },
+  { "id": "ac-technician", "name": "AC Technician", "icon": "Wind", "description": "Installation and servicing", "workerCount": 5 }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "t1",
+    "name": "Diane Uwase",
+    "photo": "https://randomuser.me/api/portraits/women/6.jpg",
+    "role": "Homeowner, Kicukiro",
+    "quote": "I used to spend a whole afternoon calling around for a plumber. Found one here in ten minutes, and he showed up the next morning exactly on time.",
+    "rating": 5
+  },
+  {
+    "id": "t2",
+    "name": "Eric Mugisha",
+    "photo": "https://randomuser.me/api/portraits/men/5.jpg",
+    "role": "Property Manager, Kimihurura",
+    "quote": "I manage six apartments and now keep a shortlist of electricians and cleaners I trust, all found through FixFinder. The verified badge actually means something.",
+    "rating": 5
+  },
+  {
+    "id": "t3",
+    "name": "Claudine Ishimwe",
+    "photo": "https://randomuser.me/api/portraits/women/9.jpg",
+    "role": "Small business owner, Remera",
+    "quote": "Hired a painter for my shop after reading real reviews from other Kigali customers. The price matched the quote with no surprises at the end.",
+    "rating": 5
+  },
+  {
+    "id": "t4",
+    "name": "Patrick Habimana",
+    "photo": "https://randomuser.me/api/portraits/men/7.jpg",
+    "role": "Homeowner, Nyarutarama",
+    "quote": "My generator died on a Sunday evening. Found an electrician marked available now and he was at my gate within the hour.",
+    "rating": 5
+  }
+]
